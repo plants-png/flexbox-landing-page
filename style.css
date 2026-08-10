@@ -111,6 +111,34 @@ main h1 {
     font-size: 26px;
     text-align: right;
 }
+.main-call-action {
+    display: flex;
+    background-color: #3882f6;
+    color: #f9faf8;
+    border-radius: 8px;
+    width: 60%;
+    padding: 30px 0;
+    padding-left: 90px;
+    margin-bottom: 80px;
+}
+.main-call-action h3 {
+    font-weight: 600;
+    font-size: 22px;
+    margin: 4px 0;
+}
+.main-call-action h4 {
+    margin: 0;
+    font-weight: 300;
+}
+.main-call-action-left {
+    flex: 2;
+}
+.main-call-action-right {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+}
 button {
     cursor: pointer;
     background-color: #3882f6;
@@ -119,5 +147,10 @@ button {
     font-weight: bold;
     border: none;
     border-radius: 8px;
-    padding: 10px 30px;
+    padding: 8px 30px;
+}
+.main-call-action button {
+    border: 2px solid #f9faf8;
+    font-weight: normal;
+    font-size: 14px;
 }
