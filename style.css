@@ -6,7 +6,7 @@ body {
 }
 header {
     background-color: #1f2937;
-    padding: 20px 10vw 100px;
+    padding: 20px 100px 100px;
 }
 header h3,
 header ul li a {
@@ -32,6 +32,7 @@ header ul {
     color: #f9faf8;
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
 }
 .header-main h1 {
     font-size: 48px;
@@ -62,7 +63,33 @@ nav {
     flex: 1;
     justify-content: center;
     align-items: center;
-    padding: 10px 160px;
+    padding: 10px 20px;
+    width: 100%;
+}
+main {
+    padding: 0 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.main-information-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.main-information-list-item {
+    max-width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex: 1;
+}
+.main-information-list-placeholder {
+    width: 140px;
+    height: 140px;
+    border: 4px solid #5f71e8;
+    border-radius: 14px;
 }
 button {
     cursor: pointer;
